@@ -1,0 +1,32 @@
+[
+  {
+    "projeto": "Vídeo Campeão Hollywood + legenda pt-BR",
+    "preco": "R$ 29,90 teste · 4 por R$ 99,90",
+    "status": "aguardando OK da v5 e dos textos",
+    "metrica": "abordagens=0 respostas=0 pix=R$ 0"
+  },
+  {
+    "projeto": "Perfil Campeão Dev IA (GitHub + Hermes + Kaggle)",
+    "preco": "R$ 49,90 / 99,90 / 149,90",
+    "status": "aguardando OK de preço na página",
+    "metrica": "abordagens=0 respostas=0 pix=R$ 0"
+  },
+  {
+    "projeto": "Notebook público Kaggle nº 1 (show-first)",
+    "preco": "grátis (prova pública)",
+    "status": "preparado, aguardando OK para publicar",
+    "metrica": "publicado=0 votos=0"
+  },
+  {
+    "projeto": "Curso Kaggle Python -> Pandas -> Intro ML",
+    "preco": "grátis",
+    "status": "fila 2027",
+    "metrica": "cursos_concluidos=0"
+  },
+  {
+    "projeto": "Transcritor pt-BR em lote (Whisper) — estudo Kaggle, serviço fora da quota",
+    "preco": "a definir com OK",
+    "status": "fila 2027",
+    "metrica": "clientes=0 pix=R$ 0"
+  }
+]
